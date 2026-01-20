@@ -1,0 +1,419 @@
+$primary-color = #857456
+$secondary-color = #e7b6da
+$text-color = #000
+$border-color = #ddd
+$max-width = 1200px
+$gap-small = 10px
+$gap-medium = 20px
+$border-radius-small = 5px
+$border-radius-medium = 20px
+$border-radius-large = 30px
+
+flex-center()
+  display flex
+  align-items center
+  justify-content center
+
+flex-column()
+  display flex
+  flex-direction column
+
+grid-center()
+  display grid
+  place-items center
+
+hover-scale(scale = 1.05)
+  transition transform 0.3s ease
+  &:hover
+    transform scale(scale)
+
+hover-opacity(opacity = 0.8)
+  transition opacity 0.3s ease
+  &:hover
+    opacity opacity
+
+*
+  margin 0
+  padding 0
+  box-sizing border-box
+
+body
+  max-width $max-width
+  margin 0 auto
+  padding $gap-medium
+  font-family Arial, sans-serif
+
+header
+  text-align center
+  margin-bottom $gap-medium
+
+header h2
+  font-size 2em
+  color $text-color
+
+nav
+  display flex
+  flex-wrap wrap
+  align-items center
+  margin-bottom $gap-small
+  color white
+  padding 3px
+  border 1px solid black
+
+nav a.menu-link
+  display inline-block
+  text-align center
+  padding 8px
+  color $text-color
+  border-radius $border-radius-small
+  text-decoration none
+  transition background-color 0.3s ease, color 0.3s ease
+  hover-opacity(0.7)
+
+nav a.menu-link.active
+  background-color blue
+  color white
+
+nav a.menu-link:hover
+  background-color rgba(0, 0, 255, 0.1)
+
+.image-grid
+  display grid
+  grid-template-columns 2fr 1fr
+  gap 0
+  margin-bottom $gap-medium
+
+.image-grid__big
+  height 200px
+  border 1px solid $border-color
+  border-right none
+  overflow hidden
+  position relative
+  hover-scale(1.02)
+
+.image-grid__small
+  display grid
+  grid-template-rows 1fr 1fr
+  gap 0
+
+.image-grid__small-item
+  height 100px
+  border 1px solid $border-color
+  overflow hidden
+  position relative
+  hover-scale(1.05)
+
+.image-grid__bottom
+  width 100%
+  height 120px
+  border 1px solid $border-color
+  overflow hidden
+  position relative
+  margin-bottom $gap-medium
+  hover-scale(1.01)
+
+.image-grid__img
+  width 100%
+  height 100%
+  display block
+  object-fit cover
+  transition transform 0.3s ease
+
+.image-grid__link
+  display block
+  width 100%
+  height 100%
+
+.main-content
+  display grid
+  grid-template-columns 1fr 1fr 2fr
+  gap $gap-medium
+  max-width $max-width
+  margin $gap-medium auto
+  padding 0 $gap-small
+
+.main-content__column
+  flex-column()
+  gap $gap-small
+
+.main-content__column--center
+  flex-column()
+  gap $gap-small
+
+.main-content__column--right
+  flex-column()
+  gap $gap-small
+
+.card
+  padding $gap-small
+  border-radius $border-radius-medium
+  flex-column()
+  gap $gap-small
+  transition box-shadow 0.3s ease, transform 0.3s ease
+
+.card:hover
+  box-shadow 0 4px 8px rgba(0, 0, 0, 0.2)
+  transform translateY(-2px)
+
+.card--top
+  background-color $primary-color
+  border-radius $border-radius-medium
+  padding 15px
+  flex-column()
+  gap $gap-small
+
+.card--bottom
+  background-color $secondary-color
+  border-radius $border-radius-medium
+  padding 15px
+  flex-column()
+  gap $gap-small
+
+.card__title
+  text-align center
+  font-size 1.1em
+  margin 0
+
+.card__text
+  font-size 0.9em
+  line-height 1.4
+  text-align justify
+  flex-grow 1
+
+.card__img
+  width 80%
+  height 100px
+  object-fit cover
+  align-self center
+  border-radius $border-radius-large
+  transition transform 0.3s ease
+  hover-scale(1.1)
+
+.card__bottom
+  margin-top auto
+
+.card__bottom--left
+  text-align left
+
+.card__bottom--right
+  text-align right
+
+.card__link
+  display inline-block
+  color $text-color
+  text-decoration none
+  font-weight bold
+  transition color 0.3s ease
+  hover-opacity(0.7)
+
+.card-row
+  display grid
+  grid-template-columns 0.2fr 0.25fr 0.55fr
+  gap $gap-small
+  padding 5px
+  border-radius $border-radius-medium
+  min-height 150px
+  transition box-shadow 0.3s ease
+
+.card-row--top
+  background-color $primary-color
+
+.card-row--bottom
+  background-color $secondary-color
+
+.card-row:hover
+  box-shadow 0 2px 4px rgba(0, 0, 0, 0.1)
+
+.card-row__img-part,
+.card-row__title-part,
+.card-row__content-part
+  flex-column()
+  justify-content flex-start
+  gap 5px
+
+.card-row__img
+  width 100px
+  height 90px
+  object-fit cover
+  border-radius $border-radius-medium
+  transition transform 0.3s ease
+  hover-scale(1.1)
+
+.card-row__title
+  text-align center
+  font-size 1.1em
+  margin 0
+
+.card-row__text
+  font-size 0.9em
+  line-height 1.4
+  text-align justify
+
+.card-row__bottom
+  margin-top auto
+
+.card-row__bottom--left
+  text-align left
+
+.card-row__bottom--right
+  text-align right
+
+.card-row__link
+  display inline-block
+  color $text-color
+  text-decoration none
+  font-weight bold
+  transition color 0.3s ease
+  hover-opacity(0.7)
+
+footer
+  margin-top 40px
+  padding $gap-medium
+  color $text-color
+  text-align left
+
+footer h4
+  display block
+  margin 0
+
+img.big
+  display block
+  width 100%
+  max-width 800px
+  height auto
+  margin 0 auto $gap-medium
+  border-radius $border-radius-medium
+  hover-scale(1.02)
+
+section.car-detail-section
+  padding $gap-medium
+  max-width 900px
+  margin 0 auto
+
+section.car-detail-section p
+  display block
+  font-size 1em
+  line-height 1.6
+  text-align justify
+  margin-bottom $gap-medium
+  color $text-color
+
+.comparison
+  padding $gap-medium
+
+.comparison__title
+  text-align center
+  font-size 2em
+  margin-bottom $gap-medium
+
+.comparison__controls
+  display flex
+  gap $gap-medium
+  margin-bottom $gap-medium
+  flex-wrap wrap
+
+.comparison__filter,
+.comparison__sort
+  flex-column()
+  gap 5px
+
+.comparison__label
+  display block
+  font-weight bold
+
+.comparison__select
+  display inline-block
+  padding 5px 10px
+  border-radius $border-radius-small
+  border 1px solid $border-color
+
+.comparison__table-wrapper
+  overflow-x auto
+  margin-bottom $gap-medium
+
+.comparison__table
+  width 100%
+  border-collapse collapse
+  background-color white
+  border 2px solid $border-color
+
+.comparison__thead
+  background-color $primary-color
+  color white
+
+.comparison__row
+  transition background-color 0.3s ease
+
+.comparison__row:hover
+  background-color rgba(133, 116, 86, 0.1)
+
+.comparison__cell
+  padding 10px
+  border 1px solid $border-color
+  text-align left
+
+.comparison__cell--header
+  font-weight bold
+  text-align center
+  border 2px solid $border-color
+
+.comparison__chart
+  margin-top $gap-medium
+  text-align center
+
+@media (max-width: 768px)
+  nav
+    flex-direction row
+
+  nav a
+    flex 1 1 calc(50% - 8px)
+    font-size 0.9em
+
+  .main-content
+    grid-template-columns 1fr
+
+  .main-content__column,
+  .main-content__column--center,
+  .main-content__column--right
+    width 100%
+
+  .card,
+  .card-row
+    width 100%
+
+  .card__img,
+  .card-row__img
+    width 100%
+    height auto
+    max-height 200px
+
+  .card-row
+    grid-template-columns 1fr !important
+    gap $gap-small
+
+  .card-row__img-part,
+  .card-row__title-part,
+  .card-row__content-part
+    width 100%
+    justify-content flex-start
+
+  .image-grid
+    grid-template-columns 1fr
+
+  .image-grid__big,
+  .image-grid__small-item,
+  .image-grid__bottom
+    height auto
+    max-height 150px
+
+  .image-grid__small-item
+    grid-template-columns 1fr 1fr
+    grid-template-rows auto
+    height auto
+    max-height 100px
+
+  .comparison__controls
+    flex-direction column
+
+  .comparison__table-wrapper
+    overflow-x scroll

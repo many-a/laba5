@@ -1,0 +1,67 @@
+extends template
+
+block nav
+  nav
+    +createMenu(dictMenu, 'Главная')
+
+block content
+  .image-grid
+    .image-grid__big
+      a.image-grid__link(href="car-detail.html")
+        img.image-grid__img(src="https://avatars.mds.yandex.net/get-autoru-vos/2153068/9364893ce9b7126cc9d50880b01275d0/1200x900", alt="Toyota Corolla")
+    .image-grid__small
+      .image-grid__small-item
+        img.image-grid__img(src="https://avatars.mds.yandex.net/i?id=ac492901efeea3ea833fc2af8d416afb_l-9067430-images-thumbs&n=13", alt="Toyota Supra")
+      .image-grid__small-item
+        img.image-grid__img(src="https://avatars.mds.yandex.net/i?id=80ea44c6e93e06f9eb0b705de7484780_l-4079990-images-thumbs&n=13", alt="BMW M5")
+  
+  .image-grid__bottom
+    img.image-grid__img(src="https://a.d-cd.net/0PG13iGJsqyFpp5ao_meU-Nc4zs-1920.jpg", alt="Car")
+  
+  .main-content
+    .main-content__column.main-content__column--center
+      .card.card--top
+        h2.card__title Toyota Corolla
+        p.card__text я езжу на своей машине с 18 лет, и она справляется со своими задачами на 5+. Появившись в 1966 году, модель под названием Corolla к 1997 году стала одним из самых продаваемых автомобилей в истории. С 1968 года в производство была запущена модель Toyota Sprinter.
+        img.card__img(src="https://avatars.mds.yandex.net/get-autoru-vos/2153068/9364893ce9b7126cc9d50880b01275d0/1200x900", alt="Toyota Corolla")
+        .card__bottom.card__bottom--right
+          a.card__link(href="#") Подробнее»
+      
+      .card.card--bottom
+        img.card__img(src="https://avatars.mds.yandex.net/i?id=ac492901efeea3ea833fc2af8d416afb_l-9067430-images-thumbs&n=13", alt="Toyota Supra")
+        h2.card__title Toyota Supra
+        p.card__text Тридцать лет назад, в эпоху Porsche 911 серии 993, японские инженеры представили автомобиль, который и сегодня способен бросить вызов современным спорткарам. Toyota Supra четвёртого поколения (A80) стала не просто иконой видеоигр и кино, а подлинным феноменом автопрома.
+        .card__bottom.card__bottom--left
+          a.card__link(href="#") Подробнее»
+    
+    .main-content__column.main-content__column--center
+      .card.card--top
+        h2.card__title Toyota Mark2
+        p.card__text Даже сейчас в 2024 году можно встретить как молодого парня/девушку на такой лайбе, так и более старшее поколение, которые до сих пор получают удовольствие от использования этого авто! Конечно очень часто эти авто разбивали в ДТП, наматывали на столбы и тд
+        img.card__img(src="https://a.d-cd.net/gZnu5Xp3cs59aZw7fu4pTPuk_II-960.jpg", alt="Toyota Mark2")
+        .card__bottom.card__bottom--right
+          a.card__link(href="#") Подробнее»
+      
+      .card.card--bottom
+        img.card__img(src="https://avatars.mds.yandex.net/i?id=80ea44c6e93e06f9eb0b705de7484780_l-4079990-images-thumbs&n=13", alt="BMW M5 F90")
+        h2.card__title BMW M5 F90
+        p.card__text По сравнению с силовым агрегатом предыдущей модели, инженеры M значительно переделали эту электростанцию: новые турбокомпрессоры с охладителями зарядного воздуха и повышенным давлением впрыска гарантируют большую максимальную мощность.
+        .card__bottom.card__bottom--left
+          a.card__link(href="#") Подробнее»
+    
+    .main-content__column.main-content__column--right
+      - var rightColumnCars = [{img: "https://avatars.mds.yandex.net/i?id=80ea44c6e93e06f9eb0b705de7484780_l-4079990-images-thumbs&n=13", title: "BMW M5 F90", text: "BMW M5 F90 оснащен 4,4-литровым V8. По сравнению с силовым агрегатом предыдущей модели, инженеры M значительно переделали электростанцию: новые турбокомпрессоры с охладителями зарядного воздуха и повышенным давлением впрыска гарантируют большую максимальную мощность.", bottomClass: "left"}, {img: "https://avatars.mds.yandex.net/i?id=80ea44c6e93e06f9eb0b705de7484780_l-4079990-images-thumbs&n=13", title: "BMW M5 F90", text: "BMW M5 F90 оснащен 4,4-литровым V8. По сравнению с силовым агрегатом предыдущей модели, инженеры M значительно переделали электростанцию: новые турбокомпрессоры с охладителями зарядного воздуха и повышенным давлением впрыска гарантируют большую максимальную мощность.", bottomClass: "left"}, {img: "https://avatars.mds.yandex.net/i?id=80ea44c6e93e06f9eb0b705de7484780_l-4079990-images-thumbs&n=13", title: "BMW M5 F90", text: "BMW M5 F90 оснащен 4,4-литровым V8. По сравнению с силовым агрегатом предыдущей модели, инженеры M значительно переделали электростанцию: новые турбокомпрессоры с охладителями зарядного воздуха и повышенным давлением впрыска гарантируют большую максимальную мощность.", bottomClass: "right"}, {img: "https://avatars.mds.yandex.net/i?id=80ea44c6e93e06f9eb0b705de7484780_l-4079990-images-thumbs&n=13", title: "BMW M5 F90", text: "BMW M5 F90 оснащен 4,4-литровым V8. По сравнению с силовым агрегатом предыдущей модели, инженеры M значительно переделали электростанцию: новые турбокомпрессоры с охладителями зарядного воздуха и повышенным давлением впрыска гарантируют большую максимальную мощность.", bottomClass: "right"}]
+      
+      each car, index in rightColumnCars
+        - var rowClass = index < 2 ? "top" : "bottom"
+        - var cardRowClass = "card-row card-row--" + rowClass
+        - var bottomClass = "card-row__bottom card-row__bottom--" + car.bottomClass
+        div(class=cardRowClass)
+          .card-row__img-part
+            img.card-row__img(src=car.img, alt=car.title)
+          .card-row__title-part
+            h2.card-row__title= car.title
+          .card-row__content-part
+            p.card-row__text= car.text
+            div(class=bottomClass)
+              a.card-row__link(href="#") Подробнее»

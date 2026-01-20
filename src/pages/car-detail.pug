@@ -1,0 +1,11 @@
+extends template
+
+block nav
+  nav
+    +createMenu(dictMenu, 'Моя машина')
+
+block content
+  img.big(src= structures[0].pict, alt= structures[0].menuItem)
+  section.car-detail-section
+    p= structures[0].firstP
+    p= structures[0].secondP
